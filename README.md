@@ -1,4 +1,11 @@
 # Ex.No.4b--MACHINE-LEARNING-MODEL-HEART-DISEASE-PREDICTION
+
+NAME: Nethelan M
+
+REG.NO.: 212225060182
+
+DATE: 27/11/2026
+
 ## AIM
 To develop a Heart Disease Prediction model using machine learning classification algorithms and compare the performance of different models using suitable evaluation metrics.
 ##  OBJECTIVES
